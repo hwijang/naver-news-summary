@@ -1,0 +1,11 @@
+{
+  "name": "naver-news-summary",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm install && npx vite build",
+    "dev": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "openai": "^4.20.1"
+  }
+}

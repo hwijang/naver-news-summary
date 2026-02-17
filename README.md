@@ -92,6 +92,12 @@ naver/
    - `naverConfigured: true` 확인
    - `http://localhost:3001/api/news/test` 로 Naver API 직접 테스트
 
+## Vercel 배포
+
+- **배포 URL:** https://naver-blush.vercel.app
+- API 키는 **Vercel 대시보드 → Settings → Environment Variables**에서 설정
+- 상세: [VERCEL_DEPLOY.md](VERCEL_DEPLOY.md)
+
 ## 참고
 
 - 네이버 API: 일 25,000회 호출 제한

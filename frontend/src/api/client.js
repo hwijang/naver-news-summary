@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.DEV ? '' : 'http://localhost:3001';
+const API_BASE = '';
 
 /**
  * 뉴스 검색 (검색만, 분석 없음)
